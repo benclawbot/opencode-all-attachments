@@ -48,7 +48,7 @@
 ```bash
 # YOLO
 
-![OpenCode Attachments · Project House](assets/project-house-hero.webp)
+![OpenCode Attachments · Project House](assets/project-house-ai-cover.webp)
 
 curl -fsSL https://opencode.ai/install | bash
 
