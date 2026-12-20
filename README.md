@@ -47,6 +47,9 @@
 
 ```bash
 # YOLO
+
+![OpenCode Attachments · Project House](assets/project-house-hero.webp)
+
 curl -fsSL https://opencode.ai/install | bash
 
 # Package managers
