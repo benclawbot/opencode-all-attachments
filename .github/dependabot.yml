@@ -1,0 +1,50 @@
+version: 2
+updates:
+  - package-ecosystem: "bun"
+    directories:
+      - "/"
+      - "/github"
+      - "/packages/console/resource"
+      - "/sdks/vscode"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 3
+    groups:
+      non-major:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
+
+  - package-ecosystem: "docker"
+    directories:
+      - "/packages/containers/base"
+      - "/packages/containers/bun-node"
+      - "/packages/containers/publish"
+      - "/packages/containers/rust"
+      - "/packages/containers/tauri-linux"
+      - "/packages/opencode"
+      - "/packages/stats/server"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 3
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 3
+    groups:
+      non-major:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
+
+  - package-ecosystem: "nix"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 3
