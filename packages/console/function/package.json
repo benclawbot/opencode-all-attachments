@@ -10,7 +10,7 @@
   },
   "devDependencies": {
     "@cloudflare/workers-types": "catalog:",
-    "@tsconfig/node22": "22.0.2",
+    "@tsconfig/node22": "22.0.8",
     "@types/bun": "catalog:",
     "@types/node": "catalog:",
     "openai": "5.11.0",
@@ -23,7 +23,7 @@
     "@ai-sdk/openai-compatible": "2.0.37",
     "@opencode-ai/console-core": "workspace:*",
     "@opencode-ai/console-resource": "workspace:*",
-    "@openauthjs/openauth": "0.0.0-20250322224806",
+    "@openauthjs/openauth": "0.4.3",
     "ai": "catalog:",
     "zod": "catalog:"
   }
