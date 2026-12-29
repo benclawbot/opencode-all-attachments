@@ -19,10 +19,10 @@
     "@solidjs/meta": "catalog:",
     "@solidjs/router": "catalog:",
     "@solidjs/start": "catalog:",
-    "d3-scale": "4.0.2",
+    "d3-scale": "4.0.3",
     "effect": "catalog:",
     "i18n-iso-countries": "7.14.0",
-    "nitro": "3.0.1-alpha.1",
+    "nitro": "3.0.26122300",
     "solid-js": "catalog:",
     "sst": "catalog:",
     "vite": "catalog:"
